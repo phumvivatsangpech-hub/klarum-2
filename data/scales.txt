@@ -1,0 +1,1028 @@
+# id|name|direction|degrees|accidentals(index:acc)
+1|Acoustic|asc|0,1,2,3,4,5,6|3:#,6:b
+2|Adonai Malakh|asc|0,1,1,2,3,4,5,6|1:b,3:b,7:b
+3|Aeolian|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+4|Aeolian Harmonic|asc|0,1,2,3,4,5,6|1:#,3:#
+5|Aeolian Major|asc|0,1,2,3,4,5,6|5:b,6:b
+6|Aeolian Pentatonic|asc|0,2,3,4,6|1:b,4:b
+7|Aeolian b1|asc|0,1,2,3,4,5,6|1:#,3:#,4:#
+8|Ahava Rabba|asc|0,1,1,2,3,4,5,6|1:b,2:#,5:b,6:b,7:b
+9|Akebono I|asc|0,1,2,4,5|2:b
+10|Akebono II|asc|0,1,3,4,5|1:b,4:b
+11|Algerian|asc|0,1,2,3,3,4,5,6|2:b,4:#,6:b
+12|Alhijaz|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+13|Altered Diminished|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:bb
+14|Altered Dominant|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:b
+15|Altered Lydian|asc|0,1,2,3,4,5,6|3:#,4:#
+16|Altered Mixolydian I|asc|0,1,2,3,4,4,5,6|5:#
+17|Altered Mixolydian II|asc|0,1,2,3,4,5,5,6|5:b
+18|Altered Pentatonic|asc|0,1,3,4,5|1:b
+19|Ambassel|asc|0,1,3,4,5|1:b,4:b
+20|Ancient Chinese|asc|0,1,2,3,4,5|3:#
+21|Anhemitonic Hexatonic|asc|0,1,2,3,4,5|3:#,4:#,5:#
+22|Arabic|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+23|Ararai|asc|0,1,2,3,4,5,6|
+24|Arezzo Major Diatonic Hexachord|asc|0,1,2,3,4,5|
+25|Asawari Thaat|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+26|Augmented Hexatonic|asc|0,1,2,4,5,6|1:#,4:b
+27|Auxiliary Diminished|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+28|Bacovia|asc|0,2,3,5,6|3:b
+29|Balinese Pelog|asc|0,1,2,4,5|1:b,2:b,4:b
+30|Banshikicho|asc|0,1,2,3,4,5,6|2:b,3:b,6:b
+31|Bartok|asc|0,1,2,3,4,5,6|3:#,6:b
+32|Bati|asc|0,2,3,4|1:b
+33|Bebop Dominant|asc|0,1,2,3,4,5,6,6|6:b
+34|Bebop Half-Diminished|asc|0,1,2,3,4,4,5,6|1:b,2:b,4:b,6:b
+35|Bebop Major I|asc|0,1,2,3,4,4,5,6|5:#
+36|Bebop Major II|asc|0,1,2,3,4,5,5,6|5:b
+37|Bebop Minor|asc|0,1,2,2,3,4,5,6|2:b,7:b
+38|Bhairavi Thaat|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+39|Bhairav Thaat|asc|0,1,2,3,4,5,6|1:b,5:b
+40|Bhairubahar Thaat|asc|0,1,2,3,4,5,6|1:b
+41|Bilawal Thaat|asc|0,1,2,3,4,5,6|2:b
+42|Bi Yu|asc|0,2,4,6|1:b,3:b
+43|Black Key Pentatonic|asc|0,1,3,4,5|
+44|Blues Nine-Note|asc|0,1,2,2,3,4,4,5,6|2:b,5:b,8:b
+45|Blues Enneatonic|asc|0,1,2,2,3,4,4,5,6|2:b,5:b,8:b
+46|Blues Heptatonic|asc|0,2,2,3,4,4,6|1:b,4:b,6:b
+47|Blues Hexatonic|asc|0,2,3,4,4,6|1:b,3:b,5:b
+48|Blues Pentatonic|asc|0,2,3,4,6|1:b,3:b,4:b
+49|Blues I|asc|0,2,3,4,6|1:b,3:b,4:b
+50|Blues Major ▲|asc|0,1,1,2,4,5|2:#
+51|Blues Major ▼|desc|7,5,4,2,2,1|4:b
+52|Blues Minor ▲|asc|0,2,3,4,4,6|1:b,3:b,5:b
+53|Blues Minor ▼|desc|7,6,4,4,3,2|1:b,3:b,5:b
+54|Blues Nonatonic|asc|0,1,2,2,3,4,4,5,6|2:b,5:b,8:b
+55|Blues III|asc|0,1,2,2,3,4,4,5,6|2:b,5:b,8:b
+56|Blues IV|asc|0,1,2,3,4,4,5,6|2:b,4:b,7:b
+57|Blues V|asc|0,2,2,3,4,4,6,6|1:b,4:b,6:b
+58|Blues VI|asc|0,2,2,3,4,4,5,6,6|1:b,4:b,7:b
+59|Bluesy R and R|asc|0,2,2,3,4,5,6|1:b,6:b
+60|Byzantine Liturgical Chromatic|asc|0,1,2,3,4,5,6|1:b,5:b
+61|Byzantine|asc|0,1,2,3,4,5,6|1:b,5:b
+62|Chad Gadyo|asc|0,1,2,3,4|2:b
+63|Chiao|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+64|Chaio Two|asc|0,1,3,5,6|3:b,4:b
+65|Chin|asc|0,2,4,5,6|1:b,2:b,3:b,4:b
+66|Chinese|asc|0,2,3,4,6|2:#
+67|Ching|asc|0,2,3,4,6|2:#
+68|Chromatic (harmonic) ▲|asc|0,1,1,2,2,3,3,4,5,5,6,6|1:b,3:b,6:#,8:b,10:b
+69|Chromatic (harmonic) ▼|desc|7,6,6,5,5,4,3,3,2,2,1,1|2:b,4:b,6:#,9:b,11:b
+70|Chromatic (melodic) ▲|asc|0,0,1,1,2,3,3,4,4,5,5,6|1:#,3:#,6:#,8:#,10:#
+71|Chromatic (melodic) ▼|desc|7,6,6,5,5,4,4,3,2,2,1,1|2:b,4:b,6:b,9:b,11:b
+72|Chromatic and Diatonic Dorian mixed|asc|0,1,1,2,3,4,5,5,6|1:b,3:b,6:b,8:b
+73|Chromatic and Permuted Diatonic Dorian mixed|asc|0,1,1,2,3,4,5,5,6|1:b,6:b
+74|Chromatic Dorian|asc|0,1,1,3,4,5,5|1:b,5:b
+75|Chromatic Hypodorian|asc|0,1,2,2,4,5,5|2:b,5:b
+76|Chromatic Hypodorian Inverse|asc|0,2,2,3,5,5,6|1:b,4:b,6:b
+77|Chromatic Hypolydian|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+78|Chromatic Hypolydian Inverse|asc|0,1,2,3,4,5,6|1:b,4:b,5:b
+79|Chromatic Hypophrygian|asc|0,2,3,4,4,6,6|1:b,3:b,5:b
+80|Chromatic Hypophrygian Inverse|asc|0,1,1,3,4,4,5|1:b,4:b
+81|Chromatic Lydian|asc|0,1,2,3,4,5,6|1:b,4:b
+82|Chromatic Lydian Inverse|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b
+83|Chromatic Mixolydian|asc|0,1,1,3,4,4,6|1:b,4:b,6:b
+84|Chromatic Mixolydian Inverse|asc|0,1,3,4,4,6,6|3:b,5:b
+85|Chromatic Phrygian|asc|0,2,2,3,5,6,6|1:b,4:b,5:b
+86|Chromatic Phrygian Inverse|asc|0,1,1,2,4,5,5|1:b,5:b
+87|Cushak|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+88|Dastgah Mahur|asc|0,1,2,3,4,5,6|
+89|Dastgah Rast Panjgah|asc|0,1,2,3,4,5,6|
+90|Deuterus authenticus|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+91|Deuterus plagis|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+92|Diatonic major|asc|0,1,2,3,4,5,6|
+93|Diatonic minor|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+94|Diminished|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+95|Diminished Blues|asc|0,1,2,2,3,4,5,6|1:b,2:b,4:#,7:b
+96|Diminished b9|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:bb
+97|Diminished Locrian|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:bb
+98|Diminished Whole-tone I|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:b
+99|Diminished Whole-tone II|asc|0,1,1,2,3,4,6|1:b,2:#,4:#,5:#,6:b
+100|Dominant 7th|asc|0,1,3,4,5,6|5:b
+101|Dominant Bebop|asc|0,1,2,3,4,5,6,6|6:b
+102|Dominant Diminished|asc|0,0,1,2,3,4,5,6|1:#,2:#,4:#,7:b
+103|Dorian/Aeolian mixed|asc|0,1,2,3,4,5,5,6|2:b,5:b,7:b
+104|Dorian Bebop|asc|0,1,2,2,3,4,5,6|2:b,7:b
+105|Dorian b2|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+106|Dorian b2 b5|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,6:b
+107|Dorian b5|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+108|Dorian b9|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,6:b
+109|Dorian Greek|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+110|Dorian|asc|0,1,2,3,4,5,6|2:b,6:b
+111|Dorian Minor|asc|0,1,2,3,4,5,6|2:b,6:b
+112|Dorian Pentatonic|asc|0,1,3,4,6|4:b
+113|Dorian #4|asc|0,1,2,3,4,5,6|2:b,3:#,6:b
+114|Dorian #11|asc|0,1,2,3,4,5,6|2:b,3:#,6:b
+115|Dorico Flamenco|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+116|Double Harmonic Major|asc|0,1,2,3,4,5,6|1:b,5:b
+117|Double Harmonic Minor|asc|0,1,2,3,4,5,6|2:b,3:#,5:b
+118|Double-Phrygian Hexatonic|asc|0,1,2,3,4,5|1:b,2:b,4:b
+119|Egyptian|asc|0,1,3,4,6|4:b
+120|Eight-Note Chinese|asc|0,1,2,3,4,5,6,6|6:b
+121|Eight-Note Diminished|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+122|Eight-Note Spanish|asc|0,1,1,2,3,4,5,6|1:b,2:#,5:b,6:b,7:b
+123|Enigmatic|asc|0,1,2,3,4,5,6|1:b,3:#,4:#,5:#
+124|Ethiopian|asc|0,1,2,3,4,5,6|5:b
+125|Eskimo Heptatonic|asc|0,1,2,3,4,5,6|2:b,6:b
+126|Eskimo Hexatonic 1|asc|0,1,2,3,4,6|2:b,5:b
+127|Eskimo Hexatonic 2 (Alaska : Point Hope)|asc|0,1,2,4,5,6|3:b,4:b
+128|Eskimo tetratonic (Alaska : Bethel)|asc|0,1,2,4|
+129|Esplá's|asc|0,1,2,2,3,4,5,6|1:b,2:b,5:b,6:b,7:b
+130|Ezel|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+131|Fifth Mode|asc|0,1,2,3,4,5|5:#
+132|Five-Note Prometheus|asc|0,1,2,4,6|3:b,4:b
+133|Four Semitone I|asc|0,2,5|2:b
+134|Four Semitone II|asc|0,2,4|2:#
+135|Freygish|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+136|Full Minor|asc|0,1,2,3,4,5,5,6,6|2:b,5:b,7:b
+137|Geez|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+138|Genus chromaticum|asc|0,1,2,2,3,4,5,5,6|1:b,2:b,6:b
+139|Genus diatonicum|asc|0,1,2,3,4,5,6,6|6:b
+140|Genus diatonicum veterum correctum|asc|0,1,2,3,4,4,5,6|4:b
+141|Genus primum|asc|0,1,3,4|
+142|Genus secundum|asc|0,2,3,4,5,6|
+143|Genus tertium|asc|0,2,2,4,5,6|1:b,4:b
+144|Ghana Heptatonic|asc|0,1,2,3,4,5,6|
+145|Ghana Pentatonic I|asc|0,1,2,3,4|2:b
+146|Ghana Pentatonic II|asc|0,1,2,4,5|
+147|Gnossiennes (Satie)|asc|0,1,2,3,4,5,6|2:b,3:#,6:b
+148|Gong|asc|0,1,2,4,5|
+149|Gregorian no.1|asc|0,1,2,3,4,5,5,6|2:b,5:b,7:b
+150|Gregorian no.2|asc|0,1,2,3,4,5,6|6:b
+151|Gregorian no.3|asc|0,1,2,3,4,5,6,6|1:b,2:b,5:b,6:b
+152|Gregorian no.4|asc|0,1,2,3,4,5,6,6|2:b,5:b,6:b
+153|Gregorian no.5|asc|0,1,2,3,3,4,5,6|4:#
+154|Gregorian no.6|asc|0,1,2,3,4,5,6,6|6:b
+155|Gregorian no.7|asc|0,1,2,3,4,5,6|6:b
+156|Gregorian no.8|asc|0,1,2,3,4,5,6|2:b,6:b
+157|Gypsy Hexatonic|asc|0,1,2,3,4,5,5|1:b,5:b
+158|Gypsy I|asc|0,1,2,3,4,5,6|2:b,3:#,5:b
+159|Gypsy II|asc|0,1,2,3,4,5,6|1:b,5:b
+160|Gu|asc|0,1,2,3,4,5,6|3:#
+161|Gu Xian|asc|0,2,3,4,6|1:b,4:b
+162|Half-Diminished|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:b
+163|Half-Diminished Bebop|asc|0,1,2,3,4,4,5,6|1:b,2:b,4:b,6:b
+164|Half-Whole step|asc|0,1,2,2,3,4,5,6|1:b,2:b,4:#,7:b
+165|Half-Whole tone|asc|0,1,2,2,3,4,5,6|1:b,2:b,4:#,7:b
+166|Han-Iwato|asc|0,1,3,4,6|1:b,4:b
+167|Han-kumoi|asc|0,1,3,4,5|4:b
+168|Hard Pentatonic|asc|0,1,3,4,5|
+169|Harmonic and Neapolitan Minor mixed|asc|0,1,1,2,3,4,5,6|1:b,3:b,6:b
+170|Harmonic Major|asc|0,1,2,3,4,5,6|5:b
+171|Harmonic Major|asc|0,1,2,3,4,5,6|5:b
+172|Harmonic Minor|asc|0,1,2,3,4,5,6|2:b,5:b
+173|Hawaiian|asc|0,1,2,3,4,5,6|2:b
+174|Hawaiian 2|asc|0,1,2,4,5,6|2:b
+175|Heptonia seconda|asc|0,1,2,3,4,5,6|2:b
+176|Hindu|asc|0,1,2,3,4,5,6|5:b,6:b
+177|Hira-joshi|asc|0,1,2,4,5|2:b,4:b
+178|Hijaz|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+179|Hijaz Major|asc|0,1,3,4,5,5,6|1:b,3:b,4:b,6:b
+180|Hijazskiar major|asc|0,1,2,3,4,5,6|1:b,5:b
+181|Honchoshi|asc|0,1,3,4,5,6|1:b,4:b,5:b
+182|Honchoshi plagal form|asc|0,1,2,3,4,6|1:b,2:b,4:b,5:b
+183|Honchoshi 2|asc|0,3|
+184|Hon-kumoi-joshi|asc|0,1,3,4,5|1:b,4:b
+185|Houseini|asc|0,1,2,2,3,4,5,5,6|2:b,6:b,8:b
+186|Houzam I Major|asc|0,1,2,3,4,5,6|1:#
+187|Houzam II|asc|0,1,2,4,4,5,6|1:b,3:b
+188|Hungarian Major|asc|0,1,2,3,4,5,6|1:#,3:#,6:b
+189|Hungarian Minor|asc|0,1,2,3,4,5,6|2:b,3:#,5:b
+190|Hyojo|asc|0,1,2,3,4,5,6|2:b,6:b
+191|Hyperaeolian|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+192|Hyperdorian|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+193|Hyperphrygian|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+194|Hypoaeolian|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+195|Hypodorian|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+196|Hypoionian|asc|0,1,2,3,4,5,6|6:b
+197|Hypolocrian|asc|0,1,2,3,4,5,6|3:#
+198|Hypolydian|asc|0,1,2,3,4,5,6|3:#
+199|Hypolydian|asc|0,1,2,3,4,5,6|3:#
+200|Hypomixolydian|asc|0,1,2,3,4,5,6|2:b,6:b
+201|Hypophrygian|asc|0,1,2,3,4,5,6|6:b
+202|Hypophrygian|asc|0,1,2,3,4,5,6|6:b
+203|In|asc|0,1,1,3,4,5,5|1:b,5:b
+204|Insen|asc|0,1,3,4,5,6|1:b,4:b,5:b
+205|Insen 2|asc|0,1,3,4,6|1:b,4:b
+206|Inverted Augmented|asc|0,1,2,3,5,5|1:b,4:b
+207|Ionian Augmented|asc|0,1,2,3,4,5,6|4:#
+208|Ionian Iastian|asc|0,1,2,3,4,5,6|6:b
+209|Ionian|asc|0,1,2,3,4,5,6|
+210|Ionian Pentatonic|asc|0,1,2,4,5|
+211|Ionian #5|asc|0,1,2,3,4,5,6|4:#
+212|Ichikotsucho|asc|0,1,2,3,3,4,5,6|4:#
+213|Iwato|asc|0,1,3,4,6|1:b,3:b,4:b
+214|John Foulds' 'Mantra of Will'|asc|0,1,2,4,4,5,5|1:b,3:b,5:b
+215|Japanese mode|asc|0,1,2,4,5|2:b,4:b
+216|Jazz Minor|asc|0,1,2,3,4,5,6|2:b
+217|Jazz Minor inverse|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+218|Jeths' mode|asc|0,1,2,3,4,5,6|2:b,4:b
+219|Jewish I|asc|0,1,1,2,3,4,5,6|1:b,2:#,5:b,6:b,7:b
+220|Jewish II|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+221|Jiao|asc|0,2,3,5,6|1:b,3:b,4:b
+222|Jia Zhong|asc|0,2,3,4,6|1:b,4:b
+223|Jin Yu|asc|0,1,3,4,6|4:b
+224|Kaffa|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+225|Kafi Thaat|asc|0,1,2,3,4,5,6|2:b,6:b
+226|Kalyan Thaat (Yaman)|asc|0,1,2,3,4,5,6|3:#
+227|Kartzihiar|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+228|Kata-kumoi|asc|0,1,2,4,5|2:b,4:b
+229|Khammaj Thaat|asc|0,1,2,3,4,5,6|6:b
+230|Kiourdi Minor|asc|0,1,2,3,4,4,5,5,6|2:b,4:b,6:b,8:b
+231|Kiourdi ▲|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+232|Kiourdi ▼|desc|7,6,5,4,3,2,1|1:b,2:b,5:b
+233|Kokin-joshi|asc|0,1,3,4,6|1:b,4:b
+234|Kubilai's Mongol|asc|0,1,2,3,4,4,5,6|4:b
+235|Kung|asc|0,1,2,3,4,5,6|3:#
+236|Kung 2|asc|0,1,2,3,5|3:#
+237|Kyemyonjo|asc|0,2,3,4,5|1:b
+238|Leading Whole-tone|asc|0,1,2,3,4,5,6|3:#,4:#,5:#
+239|Locrian Diminished|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:bb
+240|Locrian b4|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:b
+241|Locrian b7|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:bb
+242|Locrian bb7|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:bb
+243|Locrian|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+244|Locrian Nat. 2|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:b
+245|Locrian Nat. 2/6|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+246|Locrian Nat. 2 b7|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:bb
+247|Locrian Nat. 6|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,6:b
+248|Locrian #2 bb7|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:bb
+249|Locrian #2|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:b
+250|Locrian #6|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,6:b
+251|Locrian #2 #6|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+252|Lydian Augmented|asc|0,1,2,3,4,5,6|3:#,4:#
+253|Lydian Augmented #2|asc|0,1,2,3,4,5,6|1:#,3:#,4:#
+254|Lydian Diminished|asc|0,1,2,3,4,5,6|2:b,3:#
+255|Lydian Dominant|asc|0,1,2,3,4,5,6|3:#,6:b
+256|Lydian b3|asc|0,1,2,3,4,5,6|2:b,3:#
+257|Lydian b7|asc|0,1,2,3,4,5,6|3:#,6:b
+258|Lydian (Greek)|asc|0,1,2,3,4,5,6|
+259|Lydian Hexatonic|asc|0,1,3,4,5,6|
+260|Lydian|asc|0,1,2,3,4,5,6|3:#
+261|Lydian Minor b7|asc|0,1,2,3,4,5,6|2:b,3:#,6:b
+262|Lydian-Mixolydian|asc|0,1,2,3,4,5,6|3:#,6:b
+263|Lydian/Mixolydian mixed|asc|0,1,2,3,4,4,5,6,6|4:b,7:b
+264|Lydian #2|asc|0,1,2,3,4,5,6|1:#,3:#
+265|Lydian #5|asc|0,1,2,3,4,5,6|3:#,4:#
+266|Lydian #9|asc|0,1,2,3,4,5,6|1:#,3:#
+267|Magen Abot|asc|0,1,1,2,4,5,5,6|1:b,2:#,4:b,5:b,6:#
+268|Major|asc|0,1,2,3,4,5,6|
+269|Major Augmented|asc|0,1,2,3,4,5,6|4:#
+270|Major Bebop I|asc|0,1,2,3,4,4,5,6|5:#
+271|Major Bebop II|asc|0,1,2,3,4,5,5,6|5:b
+272|Major Blues ▲|asc|0,1,1,2,4,5|2:#
+273|Major Blues ▼|desc|7,5,4,2,2,1|4:b
+274|Major/Dorian mixed|asc|0,1,2,2,3,4,5,6,6|2:b,7:b
+275|Major Gipsy|asc|0,1,2,3,4,5,6|1:b,5:b
+276|Major inverse|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+277|Major Locrian mode|asc|0,1,2,3,4,5,6|4:b,5:b,6:b
+278|Major/Lydian mixed|asc|0,1,2,3,4,4,5,6|4:b
+279|Major-Minor|asc|0,1,2,3,4,5,6|5:b,6:b
+280|Major/Minor mixed|asc|0,1,2,2,3,4,5,5,6,6|2:b,6:b,8:b
+281|Major/Mixolydian mixed|asc|0,1,2,3,4,5,6,6|6:b
+282|Major Pentatonic|asc|0,1,2,4,5|
+283|Man Gong|asc|0,2,3,5,6|1:b,3:b,4:b
+284|Man Jue|asc|0,1,2,4,5|
+285|Makam Çârgâh|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+286|Makam Bûselik I|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+287|Makam Bûselik II|asc|0,1,2,3,4,5,6|2:b,5:b
+288|Makam Hijaz|asc|0,1,2,3,4,5,6,6|1:b,5:b,6:b
+289|Makam Rast|asc|0,1,2,3,4,5,6,6|6:b
+290|Maqam Ajam Ashiran|asc|0,1,2,3,4,5,6|
+291|Maqam Bayat-e-Esfahan|asc|0,1,2,3,4,5,6|2:b,5:b
+292|Maqam Hedjaz|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+293|Maqam Hicaz|asc|0,1,2,3,4,5,6|1:b,6:b
+294|Maqam Hijaz Kar|asc|0,1,2,3,4,5,6|1:b,5:b
+295|Maqam Hisar|asc|0,1,2,4,4,5,6|2:b,3:b,5:b
+296|Maqam Humayun|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+297|Maqam Huzzam|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,5:b,6:b
+298|Maqam Karcigar|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+299|Maqam Kurd|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+300|Maqam Lami|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+301|Maqam Nahawand|asc|0,1,2,0,4,5,6|2:b,5:b,6:b
+302|Maqam Nahawand Murassah|asc|0,1,2,3,4,5,6|2:b,4:b,6:b
+303|Maqam Nakriz|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+304|Maqam Nawa Athar|asc|0,1,2,4,4,5,6|2:b,3:b,5:b
+305|Maqam Nihavend|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+306|Maqam Saba Zamzam|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,5:b,6:b
+307|Maqam Shadd'araban|asc|0,1,2,2,3,4,5,6|1:b,2:b,5:b,7:b
+308|Maqam Shahnaz Kurdi|asc|0,1,2,3,4,5,6|1:b,2:b,5:b
+309|Maqam Shawq Awir|asc|0,1,2,3,4,5,6,6|6:b
+310|Maqam Sultani Yakah|asc|0,1,2,3,4,5,6|2:b,5:b
+311|Maqam Suzidil|asc|0,1,2,3,4,5,6|1:b,5:b
+312|Maqam Tarznauyn|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,6:b
+313|Maqam Uşşâk|asc|0,1,2,3,4,5,6|5:b,6:b
+314|Maqam Zanjaran|asc|0,1,2,3,4,5,6|1:b,6:b
+315|Maqam Zengule|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+316|Marwa Thaat|asc|0,1,2,4,4,5,6|1:b,3:b
+317|Mela Bhavapriya|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b,6:b
+318|Mela Cakravaka|asc|0,1,2,3,4,5,6|1:b,6:b
+319|Mela Calanata|asc|0,2,2,3,4,6|1:b,5:b
+320|Mela Carukesi|asc|0,1,2,3,4,5,6|5:b,6:b
+321|Mela Citrambari|asc|0,1,2,4,4,6,6|3:b,5:b
+322|Mela Dharmavati|asc|0,1,2,4,4,5,6|2:b,3:b
+323|Mela Dhatuvardhani|asc|0,2,2,4,4,5,6|1:b,3:b,5:b
+324|Mela Dhavalambari|asc|0,1,2,4,4,5,5|1:b,3:b,5:b
+325|Mela Dhenuka|asc|0,1,2,3,4,5,6|1:b,2:b,5:b
+326|Mela Divyamani|asc|0,1,2,4,4,6,6|1:b,2:b,3:b,5:b
+327|Mela Gamanasrama|asc|0,1,2,4,4,5,6|1:b,3:b
+328|Mela Ganamurti|asc|0,1,1,3,4,5,6|1:b,5:b
+329|Mela Gangeyabhusani|asc|0,2,2,3,4,5,6|1:b,5:b
+330|Mela Gaurimanohari|asc|0,1,2,3,4,5,6|2:b
+331|Mela Gavambodhi|asc|0,1,2,4,4,5,5|1:b,2:b,3:b,5:b
+332|Mela Gayakapriya|asc|0,1,2,3,4,5,5|1:b,5:b
+333|Mela Harikambhoji|asc|0,1,2,3,4,5,6|6:b
+334|Mela Hatakambari|asc|0,1,2,3,4,6,6|1:b,5:b
+335|Mela Hemavati|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+336|Mela Jalarnava|asc|0,1,1,4,4,5,6|1:b,3:b,5:b,6:b
+337|Mela Jhalavarali|asc|0,1,1,4,4,5,6|1:b,3:b,5:b
+338|Mela Jhankaradhvani|asc|0,1,2,3,4,5,5|2:b,5:b
+339|Mela Jyotisvarupini|asc|0,2,2,4,4,5,6|1:b,3:b,5:b,6:b
+340|Mela Kamavardhani|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+341|Mela Kanakangi|asc|0,1,1,3,4,5,5|1:b,5:b
+342|Mela Kantamani|asc|0,1,2,4,4,5,5|3:b,5:b
+343|Mela Kharaharapriya|asc|0,1,2,3,4,5,6|2:b,6:b
+344|Mela Kiravani|asc|0,1,2,3,4,5,6|2:b,5:b
+345|Mela Kokilapriya|asc|0,1,2,3,4,5,6|1:b,2:b
+346|Mela Kosalam|asc|0,2,2,4,4,5,6|1:b,3:b
+347|Mela Latangi|asc|0,1,2,4,4,5,6|3:b,5:b
+348|Mela Manavati|asc|0,1,1,3,4,5,6|1:b
+349|Mela Mararanjani|asc|0,1,2,3,4,5,5|5:b
+350|Mela Mayamalavagaula|asc|0,1,2,3,4,5,6|1:b,5:b
+351|Mela Mecakalyani|asc|0,1,2,4,4,5,6|3:b
+352|Mela Naganandini|asc|0,1,2,3,4,5,6|5:#
+353|Mela Namanarayani|asc|0,1,2,4,4,5,6|1:b,3:b,5:b,6:b
+354|Mela Nasikabhusani|asc|0,2,2,4,4,5,6|1:b,3:b,6:b
+355|Mela Natabhairavi|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+356|Mela Natakapriya|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+357|Mela Navanitam|asc|0,1,1,4,4,5,6|1:b,3:b,6:b
+358|Mela Nitimati|asc|0,1,2,4,4,6,6|2:b,3:b,5:b
+359|Mela Pavani|asc|0,1,1,4,4,5,6|1:b,3:b
+360|Mela Ragavardhani|asc|0,2,2,3,4,5,6|1:b,5:b,6:b
+361|Mela Raghupriya|asc|0,1,1,4,4,6,6|1:b,3:b,5:b
+362|Mela Ramapriya|asc|0,1,2,4,4,5,6|1:b,3:b,6:b
+363|Mela Rasikapriya|asc|0,2,2,4,4,6,6|1:b,3:b,5:b
+364|Mela Ratnangi|asc|0,1,1,3,4,5,6|1:b,5:b,6:b
+365|Mela Risabhapriya|asc|0,1,2,4,4,5,6|3:b,5:b,6:b
+366|Mela Rupavati|asc|0,1,2,3,4,6,6|1:b,2:b,5:b
+367|Mela Sadvidhamargini|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,6:b
+368|Mela Salaga|asc|0,1,1,4,4,5,5|1:b,3:b,5:b
+369|Mela Sanmukhapriya|asc|0,1,2,4,4,5,6|2:b,3:b,5:b,6:b
+370|Mela Sarasangi|asc|0,1,2,3,4,5,6|5:b
+371|Mela Senavati|asc|0,1,2,3,4,5,5|1:b,2:b,5:b
+372|Mela Shankarabharanam|asc|0,1,2,3,4,5,6|
+373|Mela Shubhapantuvarali|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b
+374|Mela Simhendramadhyama|asc|0,1,2,4,4,5,6|2:b,3:b,5:b
+375|Mela Sucaritra|asc|0,2,2,4,4,5,5|1:b,3:b,5:b
+376|Mela Sulini|asc|0,2,2,3,4,5,6|1:b
+377|Mela Suryakanta|asc|0,1,2,3,4,5,6|1:b
+378|Mela Suvarnangi|asc|0,1,2,4,4,5,6|1:b,2:b,3:b
+379|Mela Tanarupi|asc|0,1,1,3,4,6,6|1:b,5:b
+380|Mela Vacaspati|asc|0,1,2,4,4,5,6|3:b,6:b
+381|Mela Vagadhisvari|asc|0,2,2,3,4,5,6|1:b,6:b
+382|Mela Vakulabharanam|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+383|Mela Vanaspati|asc|0,1,1,3,4,5,6|1:b,6:b
+384|Mela Varunapriya|asc|0,1,2,3,4,6,6|2:b,5:b
+385|Mela Visvambhari|asc|0,1,2,4,4,6,6|1:b,3:b,5:b
+386|Mela Yagapriya|asc|0,2,2,3,4,5,5|1:b,5:b
+387|Melodic Major|asc|0,1,2,3,4,5,6|5:b,6:b
+388|Melodic Minor ▲|asc|0,1,2,3,4,5,6|2:b
+389|Melodic Minor ▼|desc|7,6,5,4,3,2,1|1:b,2:b,5:b
+390|Melodic Minor #11|asc|0,1,2,3,4,5,6|2:b,3:#
+391|Messiaen mode 1|asc|0,1,2,3,4,5|3:#,4:#,5:#
+392|Messiaen mode 2|asc|0,1,2,2,3,4,5,6|1:b,2:b,4:#,7:b
+393|Messiaen mode 2 inverse|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+394|Messiaen mode 3|asc|0,1,2,2,3,4,5,6,6|2:b,4:#,6:b,7:b
+395|Messiaen mode 4|asc|0,1,1,3,3,4,5,6|1:b,4:#,6:b
+396|Messiaen mode 4 inverse|asc|0,2,2,3,4,5,6,6|1:b,4:b,6:b
+397|Messiaen mode 5|asc|0,1,1,3,3,4,5,6|1:b,4:#,6:b
+398|Messiaen mode 6|asc|0,1,2,3,3,4,5,6|4:#,5:#,6:#
+399|Messiaen mode 6 inverse|asc|0,1,2,3,4,5,6,6|4:b,5:b,6:b
+400|Messiaen mode 7|asc|0,1,1,2,3,3,4,5,5,6|1:b,3:b,5:#,7:b
+401|Messiaen mode 7 inverse|asc|0,1,2,2,3,4,5,5,6,6|2:b,5:b,6:b,8:b
+402|Messiaen truncated mode 5|asc|0,1,3,4|1:b,2:#
+403|Messiaen truncated mode 5 inverse|asc|0,3,3,6|2:#
+404|Messiaen truncated mode 6|asc|0,1,3,4|2:#,3:#
+405|Messiaen truncated mode 6 inverse|asc|0,2,3,5|2:#,3:#
+406|Minor Bebop|asc|0,1,2,2,3,4,5,6|2:b,7:b
+407|Minor Blues ▲|asc|0,2,3,4,4,6|1:b,3:b,5:b
+408|Minor Blues ▼|desc|7,6,4,4,3,2|1:b,3:b,5:b
+409|Minor b5|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:b
+410|Minor Gipsy|asc|0,1,2,3,4,5,6|2:b,3:#,5:b
+411|Minor Gipsy inverse|asc|0,1,2,3,4,5,6|1:b,4:b,6:b
+412|Minor Hexatonic|asc|0,1,2,3,4,6|2:b,5:b
+413|Minor Locrian|asc|0,1,2,3,4,5,6|2:b,4:b,5:b,6:b
+414|Minor-Major|asc|0,1,2,3,4,5,6|2:b
+415|Minor Pentatonic|asc|0,2,3,4,6|1:b,4:b
+416|Minor Pentatonic with leading notes|asc|0,1,2,2,3,4,4,5,6,6|2:b,5:b,8:b
+417|Minyo|asc|0,2,3,5,6|1:b,3:b,4:b
+418|Mischung 1|asc|0,1,2,3,4,5,6|2:b
+419|Mischung 2|asc|0,1,2,3,4,5,6|5:b
+420|Mischung 3 Mixolydian|asc|0,1,2,3,4,5,6|6:b
+421|Mischung 4|asc|0,1,2,3,4,5,6|2:b,5:b
+422|Mischung 5 Dorian|asc|0,1,2,3,4,5,6|2:b,6:b
+423|Mischung 6|asc|0,1,2,3,4,5,6|5:b,6:b
+424|Misheberekh|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+425|Mixolydian Bebop|asc|0,1,2,3,4,5,6,6|6:b
+426|Mixolydian/Dorian mixed|asc|0,1,2,2,3,4,5,6|2:b,7:b
+427|Mixolydian b2|asc|0,1,2,3,4,5,6|1:b,6:b
+428|Mixolydian b6|asc|0,1,2,3,4,5,6|5:b,6:b
+429|Mixolydian b6 b9|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+430|Mixolydian b9|asc|0,1,2,3,4,5,6|1:b,6:b
+431|Mixolydian b9 b13|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+432|Mixolydian Greek|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+433|Mixolydian Hexatonic|asc|0,1,3,4,5,6|5:b
+434|Mixolydian|asc|0,1,2,3,4,5,6|6:b
+435|Mixolydian Pentatonic|asc|0,1,3,4,5|
+436|Mixolydian #1|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:bb
+437|Mixolydian #4|asc|0,1,2,3,4,5,6|3:#,6:b
+438|Miyako-bushi I|asc|0,1,1,3,4,5,5|1:b,5:b
+439|Miyako-bushi II|asc|0,1,3,4,6|1:b,4:b
+440|Modes of Major Pentatonic mixed|asc|0,1,2,2,3,4,5,5,6|2:b,6:b,8:b
+441|Modified Blues|asc|0,1,2,3,4,4,6|2:b,4:b,6:b
+442|Modus conjunctus|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+443|Moorish Phrygian|asc|0,1,2,2,3,4,5,6,6|1:b,2:b,6:b,7:b
+444|Nando-kyemyonjo|asc|0,1,2,3,4|2:b
+445|Natural Minor|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+446|Neapolitan Major|asc|0,1,2,3,4,5,6|1:b,2:b
+447|Neapolitan Minor|asc|0,1,2,3,4,5,6|1:b,2:b,5:b
+448|Neveseri|asc|0,1,2,4,4,5,6,6|1:b,2:b,3:b,5:b,6:b
+449|Niagari|asc|0,1,3,4,5,6|1:b,4:b,5:b
+450|Niagari 2|asc|0,4|
+451|Niaventi Minor|asc|0,1,2,4,4,5,6|2:b,3:b,5:b
+452|Nihavend|asc|0,1,2,3,4,5,6|2:b,5:b
+453|Nigriz|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+454|Nine-Note Blues|asc|0,1,2,2,3,4,4,5,6|2:b,5:b,8:b
+455|Nine-Note|asc|0,1,2,2,4,4,5,5,6|2:b,4:b,6:b
+456|Nohkan Flute|asc|0,1,3,4,5,5,6|3:b,4:b
+457|Octatonic (Half-tone, Whole-tone)|asc|0,1,2,2,3,4,5,6|1:b,2:b,4:#,7:b
+458|Octatonic (Whole-tone, Half-tone)|asc|0,1,2,3,3,4,5,6|2:b,4:#,5:#
+459|Olympos Enharmonic|asc|0,1,3,4,5|1:b,4:b
+460|Oriental|asc|0,1,2,3,4,5,6|1:b,4:b,6:b
+461|Oshikicho : Japan|asc|0,1,2,3,4,5,6|2:b,6:b
+462|Ousak minor|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+463|Overtone|asc|0,1,2,3,4,5,6|3:#,6:b
+464|Peiraiotikos|asc|0,1,2,4,4,5,6|1:b,3:b
+465|Peiraiotikos Minor|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+466|Pelog|asc|0,1,2,4,6|1:b,2:b,4:b
+467|Pentatonic Blues|asc|0,2,3,4,6|1:b,3:b,4:b
+468|Pentatonic Major|asc|0,1,2,4,5|
+469|Pentatonic Major b2|asc|0,1,2,4,5|1:b
+470|Pentatonic Major b2 b5|asc|0,1,2,4,5|1:b,3:b
+471|Pentatonic Major b2 b6|asc|0,1,2,4,5|1:b,4:b
+472|Pentatonic Major b3|asc|0,1,2,4,5|1:b,2:b,3:b
+473|Pentatonic Major b3 b6|asc|0,1,2,4,5|2:b,4:b
+474|Pentatonic Major b5|asc|0,1,2,4,5|3:b
+475|Pentatonic Major b6|asc|0,1,2,4,5|4:b
+476|Pentatonic Major b9|asc|0,1,2,4,5|1:b
+477|Pentatonic Major #9 b7|asc|0,1,2,4,6|1:#,4:b
+478|Pentatonic Minor|asc|0,2,3,4,6|1:b,4:b
+479|Pentatonic Minor added 6|asc|0,2,3,4,5,6|1:b,5:b
+480|Pentatonic Minor Major 6|asc|0,2,3,4,5|1:b
+481|Pentatonic Minor 7 b5|asc|0,2,3,4,6|1:b,3:b,4:b
+482|Pentatonic Whole Tone|asc|0,2,3,4,5|2:#,3:#,4:#
+483|Persian|asc|0,1,2,3,4,5,6|1:b,5:b
+484|Peruvian major|asc|0,1,2,3,4,5,6|
+485|Peruvian minor|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+486|Peruvian Pentatonic 1|asc|0,1,2,4,5|
+487|Peruvian Pentatonic 2|asc|0,2,3,4,6|1:b,4:b
+488|Peruvian tritonic 1|asc|0,2,4|
+489|Peruvian tritonic 2|asc|0,2,5|1:b
+490|Petrushka chord|asc|0,0,2,3,4,5,5|1:#,3:#,6:#
+491|Phrygian/Aeolian mixed|asc|0,1,1,2,3,4,5,6|1:b,3:b,6:b,7:b
+492|Phrygian Dominant|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+493|Phrygian b4|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,5:b,6:b
+494|Phrygian Greek|asc|0,1,2,3,4,5,6|2:b,6:b
+495|Phrygian Hexatonic|asc|0,2,3,4,5,6|1:b,4:b,5:b
+496|Phrygian/Locrian mixed|asc|0,1,2,3,4,4,5,6|1:b,2:b,4:b,6:b,7:b
+497|Phrygian Major|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+498|Phrygian|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+499|Phrygian-Mixolydian|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+500|Phrygian Pentatonic|asc|0,2,3,5,6|1:b,3:b,4:b
+501|Phrygian Nat. 6|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+502|Phrygian #6|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+503|Pien chih|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+504|Pilu Thaat|asc|0,1,2,3,4,5,6|2:b,5:b
+505|Ping|asc|0,1,2,3,4,5,6|3:#
+506|Pireotikos|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+507|Pomeroy|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:b
+508|Primary Pentatonic|asc|0,1,2,4,5|
+509|Prokofiev|asc|0,1,2,3,4,5,6,6|1:b,2:b,4:b,5:b,6:b
+510|Prometheus|asc|0,1,2,4,5,6|3:b,5:b
+511|Prometheus Liszt|asc|0,1,2,3,5,5|1:b,4:b
+512|Prometheus Neapolitan|asc|0,1,2,4,5,6|1:b,3:b,5:b
+513|Protus authentus|asc|0,1,2,3,4,5,6|2:b,6:b
+514|Protus plagis|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+515|Pure Minor|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+516|Purvi Thaat|asc|0,1,2,4,4,5,6|1:b,3:b,5:b,6:b
+517|P'yongjo|asc|0,1,3,4,5,6|5:b
+518|P'yongjo 2|asc|0,1,3,4,5|
+519|P'yongjo-kyemyonjo|asc|0,2,3,4,6|1:b,4:b
+520|Pyramid Hexatonic|asc|0,1,2,3,4,5|2:b,4:b
+521|Qing Shang|asc|0,2,3,4,6|1:b,4:b
+522|Qing Yu|asc|0,1,3,4,6|4:b
+523|Quan Ming|asc|0,2,3,5,6|1:b,3:b,4:b
+524|Raga Abheri|asc|0,2,3,4,6|1:b,4:b
+525|Raga Abhogi|asc|0,1,2,3,5|2:b
+526|Raga Adana|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+527|Raga Ahira-Lalita|asc|0,1,2,3,4,5,6|1:b,4:b,6:b
+528|Raga Ahir Bhairav|asc|0,1,2,3,4,5,6|1:b,6:b
+529|Raga Ahiri Todi|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+530|Raga Airavati|asc|0,1,2,3,4,5|3:#
+531|Raga Alhaiya Bilaval|asc|0,1,2,3,4,5,6,6|6:b
+532|Raga Amarasenapriya|asc|0,1,2,4,4,6|2:b,3:b
+533|Raga Ambika|asc|0,1,2,4,4,5,6|2:b,3:b
+534|Raga Amritavarshini|asc|0,2,3,4,6|2:#
+535|Raga Anandabhairavi|asc|0,1,2,3,4,5,5,6|2:b,5:b,7:b
+536|Raga Andolika|asc|0,1,3,4,5,6|5:b
+537|Raga Antara Kaishiaki|asc|0,2,4,6|3:b
+538|Raga Arabhi|asc|0,1,3,4,5|
+539|Raga Arunajualita|asc|0,1,2,4,4,5,6|2:b,3:b
+540|Raga Asavari (Asaveri)|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+541|Raga Audav Tukhari|asc|0,1,2,3,5|2:b,4:b
+542|Raga Baduhari|asc|0,2,3,4,5,6|5:b
+543|Raga Bageshri|asc|0,1,2,3,4,5,6|2:b,6:b
+544|Raga Bageshri 2|asc|0,1,2,3,5,6|2:b,5:b
+545|Raga Bahar|asc|0,1,2,3,4,5,6,6|2:b,6:b
+546|Raga Bairagi (Baira)|asc|0,1,3,4,6|1:b,4:b
+547|Raga Barbara|asc|0,1,2,4,5,6|3:b,5:b
+548|Raga Basant|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+549|Raga Bauli|asc|0,1,2,4,5,6|1:b,4:b
+550|Raga Bhankar|asc|0,1,2,3,4,5,5|1:b,4:b,6:b
+551|Raga Bhanumanjari|asc|0,2,2,3,4,6|1:b,5:b
+552|Raga Bhanumati|asc|0,1,1,3,4,5,6|1:b,6:b
+553|Raga Bhatiyar|asc|0,1,2,3,4,4,5,6|1:b,4:b
+554|Raga Bhavani|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b,6:b
+555|Raga Bhavani 2|asc|0,1,3,5|
+556|Raga Bhavani 2|asc|0,1,3,5|
+557|Raga Bhimpalasi|asc|0,1,2,3,4,5,6|2:b,6:b
+558|Raga Bhinna Pancama|asc|0,1,3,4,5,6|4:b
+559|Raga Bhinna Shadja|asc|0,2,3,5,6|
+560|Raga Bhogachayanata|asc|0,2,2,3,4,5,6|1:b,6:b
+561|Raga Bhup (Bhopali)|asc|0,1,2,4,5|
+562|Raga Bhupalam|asc|0,1,2,4,5|1:b,2:b,4:b
+563|Raga Bhupala Todi|asc|0,1,2,4,5|1:b,2:b,4:b
+564|Raga Bhupeshwari|asc|0,1,2,4,5|4:b
+565|Raga Bhusavati|asc|0,1,2,4,4,5,6|3:b,6:b
+566|Raga Bibhas (bhairava)|asc|0,1,2,4,5|1:b,2:b,4:b
+567|Raga Bibhas (marva)|asc|0,1,2,4,5|1:b
+568|Raga Bihag|asc|0,1,2,3,4,4,5,6|4:b
+569|Raga Bilahari|asc|0,1,2,4,5|
+570|Raga Bilashkhani|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+571|Raga Bilwadala|asc|0,2,5|
+572|Raga Bindumalini|asc|0,1,2,3,4,5,6|1:b,6:b
+573|Raga Brindabani Sarang|asc|0,1,3,4,6,6|4:b
+574|Raga Brindabani Tilang|asc|0,2,3,4,6,6|4:b
+575|Raga Budhamanohari|asc|0,1,2,3,4|
+576|Raga Camara|asc|0,1,2,4,4,5,6|2:b,3:b,5:b,6:b
+577|Raga Chandrajyoti|asc|0,1,1,4,4,5|1:b,3:b
+578|Raga Chandrakauns (kafi)|asc|0,2,3,5,6|1:b,4:b
+579|Raga Chandrakauns (kiravani)|asc|0,2,3,5,6|1:b,3:b
+580|Raga Chandrakauns (modern)|asc|0,2,3,5,6|1:b
+581|Raga Charukeshi|asc|0,1,2,3,4,5,6|5:b,6:b
+582|Raga Chaturangini|asc|0,1,2,3,4,6,6|3:#,5:b
+583|Raga Chaturangini 2|asc|0,1,2,3,4,6|3:#
+584|Raga Chaya Nat|asc|0,1,2,3,3,4,5,6|4:#
+585|Raga Chaya Vati|asc|0,1,2,3,5,6|1:b
+586|Raga Chaya Todi|asc|0,1,2,4,5|1:b,2:b,3:b,4:b
+587|Raga Chinthamani|asc|0,1,2,4,4,5,5,6|2:b,3:b,5:b,7:b
+588|Raga Chinthamani 2|asc|0,1,2,4,4,5,6|2:b,3:b,5:b,6:b
+589|Raga Chitthakarshini|asc|0,1,2,3,5|1:b,2:b,4:b
+590|Raga Cudamani|asc|0,2,2,3,4,5,6|1:b,5:b,6:b
+591|Raga Darbar|asc|0,1,3,4,5,6|5:b
+592|Raga Desh|asc|0,1,3,4,6|
+593|Raga Deshgaur|asc|0,1,4,5,6|1:b,3:b
+594|Raga Deshi|asc|0,1,2,3,4,5,5,6|2:b,5:b,7:b
+595|Raga Deshi 2|asc|0,1,2,3,4,5,6|2:b
+596|Raga Deshi 3|asc|0,1,2,3,4,5,6|2:b,5:b
+597|Raga Desh Malhar|asc|0,1,2,3,4,5,6,6|6:b
+598|Raga Desisimharavam|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+599|Raga Deskar|asc|0,1,2,4,5|
+600|Raga Desya Todi|asc|0,2,3,4,5,6|1:b,4:b,5:b
+601|Raga Devakriya|asc|0,1,3,4,5|
+602|Raga Devamani|asc|0,2,2,4,5,6|1:b,4:b
+603|Raga Devarangini|asc|0,1,2,3,4,5|
+604|Raga Devaranjani 2 (Devaranji)|asc|0,3,4,5,6|3:b
+605|Raga Devarashtra|asc|0,2,2,4,4,5,6|1:b,3:b,5:b
+606|Raga Dhani (Suddha Dhanyasi)|asc|0,2,3,4,6|1:b,4:b
+607|Raga Dhauta Pancama|asc|0,2,2,4,4,5,6|1:b,3:b,5:b
+608|Raga Dhavalangam|asc|0,1,2,4,4,5|1:b,3:b,5:b
+609|Raga Dhavalashri|asc|0,2,3,4,5|2:#
+610|Raga Dhipaka|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+611|Raga Dhunibinnashadjam|asc|0,1,2,3,4,5,6|1:b,2:b,5:b
+612|Raga Dipak|asc|0,1,2,3,4,4|4:b
+613|Raga Dumyaraga|asc|0,1,2,4,4,5,6|2:b,3:b
+614|Raga Durga|asc|0,1,3,4,5|
+615|Raga Dvigandharabushini|asc|0,1,2,2,4,5,5|2:b,5:b
+616|Raga Gamakakriya|asc|0,1,2,4,4,6|1:b,3:b
+617|Raga Gamakasamantam|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b
+618|Raga Gambhiranata|asc|0,2,3,4,6|
+619|Raga Ganasamavarali|asc|0,1,1,3,4,5,6|1:b,5:b
+620|Raga Ganavaridhi|asc|0,2,2,3,4,5,6|1:b,6:b
+621|Raga Gandharavam|asc|0,1,2,3,4,6|1:b,2:b,5:b
+622|Raga Gangatarangini|asc|0,2,3,4,5,6|3:b,4:b
+623|Raga Gaud Sarang|asc|0,1,2,3,3,4,5,6|4:#
+624|Raga Gaula|asc|0,1,2,3,4,6|1:b,5:b
+625|Raga Gauri|asc|0,1,3,4,6|1:b
+626|Raga Gaurikriya|asc|0,2,4,4,6,6|1:b,2:b,4:b
+627|Raga Gauri Velavali|asc|0,1,2,3,4,5|2:b
+628|Raga Geyahejjajji|asc|0,1,2,3,4,5|1:b,5:b
+629|Raga Ghandarva|asc|0,1,1,4,4,6,6|1:b,3:b,5:b
+630|Raga Ghantana|asc|0,1,2,3,5,6|2:b,4:b
+631|Raga Girija|asc|0,2,3,5,6|3:b
+632|Raga Girvani|asc|0,1,2,4,4,5,5|1:b,2:b,3:b,5:b
+633|Raga Gitapriya|asc|0,1,2,4,4,5,6|3:b,5:b
+634|Raga Gopikatilaka|asc|0,1,2,4,4,6|2:b,3:b,5:b
+635|Raga Gopikavasantam|asc|0,2,3,4,5,6|1:b,4:b,5:b
+636|Raga Gopriya|asc|0,1,2,4,5,6|3:b,4:b,5:b
+637|Raga Gorakh Kalyan|asc|0,1,3,4,5,6|5:b
+638|Raga Gowleeswari|asc|0,1,3,5|1:b,3:b
+639|Raga Guhamanohari|asc|0,1,3,5,6|4:b
+640|Raga Gunakri (Gunakali)|asc|0,1,3,4,5|1:b,4:b
+641|Raga Gurjari Todi|asc|0,1,2,4,5,6|1:b,2:b,3:b,4:b,5:b
+642|Raga Hamir Kalyani|asc|0,1,2,3,4,4,5,6|4:b
+643|Raga Hamsadhvani (Hansadhvani)|asc|0,1,2,4,6|
+644|Raga Hamsagiri|asc|0,2,2,4,4,6,6|1:b,3:b,5:b
+645|Raga Hamsalata|asc|0,1,2,4,4,5,6|3:b,5:b
+646|Raga Hamsanada|asc|0,1,3,4,6|2:#
+647|Raga Hamsanandi|asc|0,1,2,4,5,6|1:b,3:b
+648|Raga Hamsanandi 2|asc|0,1,2,3,5,6|1:b,4:b
+649|Raga Hamsanarayani|asc|0,1,2,4,4,6|1:b,3:b
+650|Raga Hamsa Vinodini|asc|0,1,2,3,5,6|
+651|Raga Hansadhvani (Hamsadhvani)|asc|0,1,2,4,6|
+652|Raga Harikauns|asc|0,2,4,5,6|1:b,2:b,3:b,4:b
+653|Raga Hari Nata|asc|0,2,3,4,5,6|
+654|Raga Harini|asc|0,1,2,3,4,5,6|6:b
+655|Raga Haripriya|asc|0,1,2,3,4,5,6|5:b
+656|Raga Haripriya 2|asc|0,1,3,5|3:b
+657|Raga Hejjajji|asc|0,1,2,4,5,5|1:b,3:b,4:b
+658|Raga Hindol (Sunada Vinodini)|asc|0,2,3,5,6|2:#
+659|Raga Hindola|asc|0,2,3,5,6|1:b,3:b,4:b
+660|Raga Hindolita|asc|0,2,3,5,6|
+661|Raga Indupriya|asc|0,1,2,4,4,5|1:b,3:b,5:b
+662|Raga Jaganmohanam|asc|0,1,4,4,5,6|2:b,4:b,5:b
+663|Raga Jait Kalyan|asc|0,1,2,4,5|
+664|Raga Janasammodini|asc|0,1,2,4,5|4:b
+665|Raga Janjhuti|asc|0,1,2,3,4,5,6|6:b
+666|Raga Jaunpuri|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+667|Raga Jayakauns|asc|0,2,3,4,6|1:b,3:b,4:b
+668|Raga Jeyasuddhamalavi|asc|0,1,2,3,4,6,6|1:b,5:b
+669|Raga Jhankara Bhramavi|asc|0,1,2,3,4,5,5|2:b,5:b
+670|Raga Jinavali|asc|0,1,1,4,4,5,6|1:b,3:b,5:b
+671|Raga Jivantika|asc|0,1,3,4,5,6|1:b
+672|Raga Jivantini|asc|0,2,4,4,6,6|1:b,2:b,4:b
+673|Raga Jog|asc|0,2,2,3,4,6|1:b,5:b
+674|Raga Jogiya|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+675|Raga Jotismatti|asc|0,2,2,4,4,5,6|1:b,3:b,5:b,6:b
+676|Raga Jyoti|asc|0,2,4,4,5,6|2:b,4:b,5:b
+677|Raga Kaikavasi|asc|0,1,2,4,4,6,6|2:b,3:b,5:b
+678|Raga Kaishikiranjani (Kaushiranjani)|asc|0,1,2,3,5,6|2:b,4:b
+679|Raga Kalagada|asc|0,1,2,4,5,5|1:b,4:b
+680|Raga Kalahamsa|asc|0,2,2,3,4,5,5|1:b,5:b
+681|Raga Kalakanthi|asc|0,1,2,3,4,5,5|1:b,5:b
+682|Raga Kalakanthi 2|asc|0,1,3,4,5,5|1:b,4:b
+683|Raga Kalamurti|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b,6:b
+684|Raga Kalavati|asc|0,1,2,3,4,5|1:b
+685|Raga Kalingada|asc|0,1,2,3,4,5,6|1:b,5:b
+686|Raga Kalyana|asc|0,1,2,3,4,5,6|2:b,5:b
+687|Raga Kalyani Keseri|asc|0,1,2,3,4,5|3:#
+688|Raga Kamalamanohari|asc|0,2,3,4,5,6|4:b
+689|Raga Kamalamanohari 2|asc|0,2,3,4,5,6|4:b,5:b
+690|Raga Kambhoji|asc|0,1,2,3,4,5|
+691|Raga Kanakambari|asc|0,1,1,3,4,5,5|1:b,5:b
+692|Raga Kannadabangala|asc|0,1,2,3,4,5|1:b,5:b
+693|Raga Kapijingla|asc|0,1,2,3,5,6|2:b,5:b
+694|Raga Kashyapi|asc|0,1,2,4,5,6|1:b,2:b,4:b,5:b
+695|Raga Kasiramakriya|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+696|Raga Kaushikdhvani|asc|0,2,3,5,6|
+697|Raga Kaushiranjani / Kaishikiranjani|asc|0,1,2,3,5,6|2:b,4:b
+698|Raga Kedar|asc|0,1,2,3,4,4,5,6|4:b
+699|Raga Kedaram|asc|0,1,2,3,4,6|
+700|Raga Keseri|asc|0,1,2,3,4,5,5|5:b
+701|Raga Khamaj|asc|0,1,2,3,4,5,6,6|6:b
+702|Raga Khamaji Durga|asc|0,2,3,5,6|4:b
+703|Raga Khamas|asc|0,2,3,4,5,6|5:b
+704|Raga Khambhavati|asc|0,1,2,3,4,5,6|6:b
+705|Raga Kiranavali|asc|0,1,2,3,4,5,6|2:b,5:b
+706|Raga Kirvani|asc|0,1,2,3,4,5,6|2:b,5:b
+707|Raga Kokila|asc|0,1,2,4,5|
+708|Raga Kokilaravam|asc|0,1,2,3,4,5,6|1:b,2:b
+709|Raga Kokil Pancham|asc|0,2,3,4,5|1:b,4:b
+710|Raga Kshanika|asc|0,1,3,5,6|1:b,3:b
+711|Raga Kumarapriya|asc|0,1,1,5,6|1:b,3:b
+712|Raga Kumbhini|asc|0,1,1,4,4,5,6|1:b,3:b
+713|Raga Kumud|asc|0,1,2,4,5,6|
+714|Raga Kumudki (Kumurdaki)|asc|0,1,2,4,6|3:b
+715|Raga Kuntala|asc|0,1,2,4,4,5,5|3:b,5:b
+716|Raga Kuntalavarali (Kuntvarali)|asc|0,3,4,5,6|4:b
+717|Raga Kusumakaram|asc|0,2,2,4,4,5,6|1:b,3:b
+718|Raga Lalit|asc|0,1,2,3,4,5,6|1:b,4:b
+719|Raga Lalita|asc|0,1,2,3,4,5,6|1:b,4:b,5:b
+720|Raga Lalita 2|asc|0,1,2,3,5,6|1:b,4:b
+721|Raga Lalit Bhairav|asc|0,1,2,3,5,6|1:b,4:b,5:b
+722|Raga Lasaki|asc|0,1,3,4,6|1:b,4:b
+723|Raga Latantapriya|asc|0,1,3,4,5|1:b,4:b
+724|Raga Latika|asc|0,1,2,4,5,6|4:b
+725|Raga Lavangi|asc|0,1,4,6|1:b,3:b
+726|Raga Madhava Manohari|asc|0,1,2,4,4,5,6|2:b,3:b,5:b
+727|Raga Madhmat Sarang|asc|0,1,3,4,6|4:b
+728|Raga Madhukauns (hexatonic)|asc|0,2,4,4,5,6|1:b,2:b,5:b
+729|Raga Madhukauns (pentatonic)|asc|0,2,4,4,6|1:b,2:b,4:b
+730|Raga Madhuranjani|asc|0,2,3,4,6|1:b
+731|Raga Madhuri|asc|0,2,3,4,5,6,6|5:b
+732|Raga Madhuvanti|asc|0,1,2,4,4,5,6|2:b,3:b
+733|Raga Madhyamavati|asc|0,1,3,4,6|4:b
+734|Raga Mahathi|asc|0,2,4,6|3:b
+735|Raga Malahari|asc|0,1,2,3,4,5|1:b,5:b
+736|Raga Malarani (Hamsanada)|asc|0,1,4,4,6,6|2:b,4:b
+737|Raga Malashri|asc|0,2,3,4,6|2:#
+738|Raga Malashri 2|asc|0,2,4|
+739|Raga Malayamarutam|asc|0,1,2,4,5,6|1:b,5:b
+740|Raga Malgunji|asc|0,1,2,2,3,4,5,6,6|2:b,7:b
+741|Raga Malkauns (Malakosh)|asc|0,2,3,5,6|1:b,3:b,4:b,5:b
+742|Raga Malini|asc|0,1,2,3,4,5,5|1:b,2:b,5:b
+743|Raga Mamata|asc|0,2,4,5,6|
+744|Raga Manaranjani I|asc|0,1,2,4,6|1:b,4:b
+745|Raga Manaranjani II|asc|0,1,3,4,5|1:b
+746|Raga Manavi|asc|0,1,2,4,5,6|2:b,5:b
+747|Raga Mand|asc|0,2,3,4,5|
+748|Raga Mandari|asc|0,1,2,4,4,6|1:b,3:b
+749|Raga Manirangu|asc|0,1,2,3,4,6|2:b,5:b
+750|Raga Manohari|asc|0,2,3,4,5,6|1:b,5:b
+751|Raga Manoranjani|asc|0,1,1,3,4,5,6|1:b
+752|Raga Marga Hindola|asc|0,2,3,5,6|1:b
+753|Raga Matha Kokila (Matkokil)|asc|0,1,4,5,6|4:b
+754|Raga Megh|asc|0,1,3,4,6|4:b
+755|Raga Megh (Megh Malhar)|asc|0,1,3,4,6,6|4:b
+756|Raga Megharanjani|asc|0,1,2,3,5|1:b,4:b
+757|Raga Megharanji|asc|0,1,2,3,6|1:b
+758|Raga Mian Ki Malhar|asc|0,1,2,3,4,5,6,6|2:b,6:b
+759|Raga Mohanam|asc|0,1,2,4,5|
+760|Raga Mohanangi|asc|0,2,2,4,5|1:b
+761|Raga Mruganandana|asc|0,1,2,3,5,6|3:#
+762|Raga Mukhari|asc|0,1,2,3,4,5,5,6|2:b,5:b,7:b
+763|Raga Multani|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b
+764|Raga Multani 2|asc|0,2,4,4,6|1:b,2:b
+765|Raga Nabhomani|asc|0,1,1,4,4,5,6|1:b,3:b,6:b
+766|Raga Nabhomani 2|asc|0,1,1,4,4|1:b,3:b
+767|Raga Nagabharanam|asc|0,1,2,3,4,6,6|5:b
+768|Raga Nagagandhari|asc|0,1,3,4,5,6|
+769|Raga Nagasvaravali|asc|0,2,3,4,5|
+770|Raga Nalinakanti|asc|0,1,2,3,4,6|
+771|Raga Nandkauns|asc|0,2,2,3,4,5,6|1:b,6:b
+772|Raga Narayani|asc|0,1,3,4,5,6|5:b
+773|Raga Narmada|asc|0,1,2,4,4,5,6|1:b,3:b,5:b,6:b
+774|Raga Nasamani|asc|0,2,2,4,4,5,6|1:b,3:b,6:b
+775|Raga Nata|asc|0,2,3,4,6|1:b
+776|Raga Natabharanam|asc|0,1,2,3,4,5,6|1:b,2:b,6:b
+777|Raga Nattaikurinji|asc|0,1,2,3,5,6|5:b
+778|Raga Navamanohari|asc|0,1,3,4,5,6|4:b,5:b
+779|Raga Nayaki|asc|0,1,2,3,4,6|2:b,5:b
+780|Raga Nayaki Kanada|asc|0,1,2,3,4,5,6|2:b,6:b
+781|Raga Neelangi|asc|0,1,2,4,5,5|2:b,3:b,4:b
+782|Raga Neroshta|asc|0,1,2,5,6|
+783|Raga Nigamagamini|asc|0,2,4,6|2:b
+784|Raga Nileshwari|asc|0,2,3,4,4,6|1:b,3:b,5:b
+785|Raga Nisada|asc|0,1,2,4,4,6,6|2:b,3:b,5:b
+786|Raga Nishadi|asc|0,1,3,4,5,6|2:#
+787|Raga None|asc|0,2,2,3,4,6,6|1:b,5:b
+788|Raga Ongkari|asc|0,3,4|1:#
+789|Raga Padi|asc|0,1,3,4,5,6|1:b,4:b
+790|Raga Pahadi|asc|0,1,2,3,4,5,5,6,6|5:b,7:b
+791|Raga Palasi|asc|0,1,2,3,4,6|2:b,5:b
+792|Raga Pancama|asc|0,1,2,4,5,6|1:b,3:b
+793|Raga Pantuvarali|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+794|Raga Paraj|asc|0,1,2,3,4,5,6|1:b,5:b
+795|Raga Paraju|asc|0,2,3,4,5,6|4:b
+796|Raga Partiravam|asc|0,1,2,4,4,5,6|1:b,3:b
+797|Raga Patdip|asc|0,1,2,3,4,5,6|2:b
+798|Raga Phenadyuti|asc|0,1,1,3,4,5,6|1:b,5:b,6:b
+799|Raga Phenadyuti 2|asc|0,1,3,4,5,6|1:b,4:b,5:b
+800|Raga Pilu|asc|0,1,2,3,4,5,5,6,6|2:b,5:b,7:b
+801|Raga Pratapa|asc|0,1,2,4,4,5,6|1:b,3:b,5:b,6:b
+802|Raga Priyadharshini|asc|0,1,3,5,6|3:b
+803|Raga Puriya|asc|0,1,2,4,4,5,6|1:b,3:b
+804|Raga Puriya 2|asc|0,1,2,4,5,6|1:b,3:b
+805|Raga Puriya Dhanashri|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+806|Raga Puriya Kalyan|asc|0,1,2,4,4,5,6|1:b,3:b
+807|Raga Purnalalita|asc|0,1,2,3,4|2:b
+808|Raga Purna Pancama|asc|0,1,2,3,4,5|1:b,5:b
+809|Raga Puruhutika|asc|0,3,4,5,6|
+810|Raga Purvaholika|asc|0,3,4,5,6|
+811|Raga Pushpalithika|asc|0,1,2,3,4,6|2:b,5:b
+812|Raga Putrika|asc|0,1,1,5,5|1:b,3:b
+813|Raga Ragamalini|asc|0,1,2,3,4,5|1:b
+814|Raga Rageshri|asc|0,1,2,3,5,6,6|5:b
+815|Raga Rageshri 2 (Rageshwari)|asc|0,1,2,3,5,6|5:b
+816|Raga Rajeshwari|asc|0,2,3,5,6|1:b
+817|Raga Ramamanohari|asc|0,1,2,4,4,5,6|1:b,3:b,6:b
+818|Raga Ramamanohari 2|asc|0,2,3,4,5,6|4:b
+819|Raga Ramdasi Malhar|asc|0,1,2,2,3,4,5,6,6|2:b,7:b
+820|Raga Ramkali (Ramakri)|asc|0,1,2,3,4,4,5,6|1:b,4:b,6:b
+821|Raga Ramkali 2|asc|0,1,2,4,5|1:b,2:b,4:b
+822|Raga Rangini|asc|0,1,2,4,5,6|2:b,3:b
+823|Raga Ranjani|asc|0,1,2,4,5,6|2:b,3:b
+824|Raga Rasamanjari|asc|0,2,2,4,4,6,6|1:b,3:b,5:b
+825|Raga Rasamanjari 2|asc|0,2,2,4,4,6|1:b,3:b
+826|Raga Rasavali|asc|0,1,3,4,5,6|1:b,5:b
+827|Raga Rasika Ranjani|asc|0,1,2,4,5|1:b
+828|Raga Rasranjani|asc|0,1,3,5,6|
+829|Raga Ratipriya|asc|0,1,2,4,4,5,6|3:b,5:b,6:b
+830|Raga Ratnakanthi|asc|0,1,2,3,4,6|3:#
+831|Raga Ravikriya|asc|0,1,1,4,4,6,6|1:b,3:b,5:b
+832|Raga Reva|asc|0,1,2,4,5|1:b,4:b
+833|Raga Revagupti|asc|0,1,2,4,5|1:b,4:b
+834|Raga Rudra Pancama|asc|0,1,2,3,5,6|1:b,5:b
+835|Raga Rukmangi|asc|0,1,2,4,6|1:b,2:b,4:b
+836|Raga Sahera|asc|0,1,2,3,4,5|3:#,4:#,5:#
+837|Raga Sailadesakshi|asc|0,2,2,3,4,5,6|1:b
+838|Raga Salagavarali|asc|0,1,2,4,5,6|1:b,2:b,5:b
+839|Raga Salanganata|asc|0,1,3,4,5|1:b,4:b
+840|Raga Samanta|asc|0,1,2,3,4,6,6|5:b
+841|Raga Samudhra Priya|asc|0,2,4,4,6|1:b,2:b,4:b
+842|Raga Sanjh ka Hindol|asc|0,2,3,5,6|2:#
+843|Raga Sankara (Shankara)|asc|0,1,2,4,5,6|
+844|Raga Santanamanjari|asc|0,2,2,4,4,5,5|1:b,3:b,5:b
+845|Raga Sarasanana|asc|0,1,2,3,5,6|4:b
+846|Raga Sarasvati|asc|0,1,3,4,5,6|2:#,5:b
+847|Raga Saravati (Sharavati)|asc|0,2,3,4,5,5|4:b
+848|Raga Sarvasri|asc|0,3,4|
+849|Raga Saugandhini|asc|0,1,4,4,5|1:b,2:b,4:b
+850|Raga Saurashtra|asc|0,1,2,3,4,5,5,6|1:b,5:b
+851|Raga Sauviram|asc|0,1,2,4,4,5,6|1:b,2:b,3:b
+852|Raga Saveri|asc|0,1,3,4,5|1:b,4:b
+853|Raga Savitri|asc|0,2,3,4,6,6|4:b
+854|Raga Senagrani|asc|0,1,2,3,4,5,5|1:b,2:b,5:b
+855|Raga Shailaja|asc|0,2,4,5,6|1:b,3:b,4:b
+856|Raga Shankarabharanam|asc|0,1,2,3,4,5,6|
+857|Raga Shilangi|asc|0,2,3,4,6|2:#
+858|Raga Shobhavari|asc|0,1,3,4,5|4:b
+859|Raga Shri|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+860|Raga Shri Kalyan|asc|0,1,3,4,5|2:#
+861|Raga Shubravarni|asc|0,1,4,5,6|2:b,4:b
+862|Raga Shuddh Kalyan|asc|0,1,2,3,4,5,6|3:#
+863|Raga Simharava (Sinharavam)|asc|0,1,2,4,4,6|2:b,3:b,5:b
+864|Raga Simhavahini|asc|0,2,3,4,5,6|4:b
+865|Raga Sindhi-Bhairavi|asc|0,1,1,2,2,3,4,5,6,6|1:b,3:b,7:b,8:b
+866|Raga Sindhura|asc|0,1,2,3,4,5,6,6|2:b,6:b
+867|Raga Sindhu Ramakriya|asc|0,2,3,4,5,6|4:b
+868|Raga Sindhura Kafi|asc|0,1,2,3,4,6|2:b
+869|Raga Siva Kambhoji|asc|0,1,2,3,4,6|5:b
+870|Raga Sivaranjini (Shivranjani)|asc|0,1,2,4,5|2:b
+871|Raga Sohani|asc|0,1,2,4,4,5,6|1:b,3:b
+872|Raga Sohini|asc|0,1,2,3,5,6|1:b,4:b
+873|Raga Sorati|asc|0,1,3,4,5,6,6|5:b
+874|Raga Sowrashtram|asc|0,1,2,3,4,5,6|1:b
+875|Raga Sriraga|asc|0,1,2,3,4,5,6|2:b,6:b
+876|Raga Sriranjani|asc|0,1,2,3,5,6|2:b,5:b
+877|Raga Srutiranjani|asc|0,1,2,4,4,5,5|3:b,5:b
+878|Raga Sthavarajam|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,6:b
+879|Raga Suddha Bangala|asc|0,1,2,3,4,5|2:b
+880|Raga Suddha Dhanyasi (Dhani)|asc|0,2,3,4,6|1:b,4:b
+881|Raga Suddha Mukhari|asc|0,1,1,3,5,5|1:b,4:b
+882|Raga Suddha Pancama|asc|0,1,2,3,4,5,6|1:b,4:b,5:b
+883|Raga Suddha Ramakriya|asc|0,1,2,4,4,5,6|1:b,3:b,5:b
+884|Raga Suddha Saveri|asc|0,1,3,4,5|
+885|Raga Suddha Simantini|asc|0,1,2,3,4,5|1:b,2:b,5:b
+886|Raga Suddha Todi|asc|0,1,2,3,5,6|1:b,2:b,4:b,5:b
+887|Raga Suha Kanada|asc|0,1,2,0,4,5,6|2:b,5:b,6:b
+888|Raga Suha Sughrai|asc|0,1,2,3,4,6|2:b,5:b
+889|Raga Sumukam|asc|0,1,3,6|2:#
+890|Raga Suposhini|asc|0,1,3,4,5,6|5:b
+891|Raga Supradhipam|asc|0,1,2,3,4,5,6|1:b
+892|Raga Surati|asc|0,1,2,3,4,5,6|6:b
+893|Raga Sur Malhar|asc|0,1,3,4,5,6,6|5:b
+894|Raga Surya|asc|0,2,3,5,6|1:b,4:b
+895|Raga Sutradhari|asc|0,1,3,4,5|4:b
+896|Raga Syamalam|asc|0,1,2,4,4,5|2:b,3:b,5:b
+897|Raga Takka|asc|0,2,3,4,5,6|1:b,4:b
+898|Raga Tanukirti|asc|0,1,1,3,4,6,6|1:b,5:b
+899|Raga Tarangini|asc|0,1,2,3,4,5,6|5:b,6:b
+900|Raga Tilang|asc|0,2,3,4,6,6|4:b
+901|Raga Tivravahini|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,6:b
+902|Raga Trimurti|asc|0,1,2,4,5,6|2:b,4:b,5:b
+903|Raga Trishuli|asc|0,2,2,3,4,5,6|1:b
+904|Raga Udayaravicandrika|asc|0,2,3,4,6|1:b
+905|Raga Udhayaravi Chandrika|asc|0,2,3,4,6|1:b,4:b
+906|Raga Vaijayanti|asc|0,1,3,4,6|2:#
+907|Raga Valaji|asc|0,2,4,5,6|4:b
+908|Raga Vamsavathi|asc|0,1,2,4,4,6,6|1:b,2:b,3:b,5:b
+909|Raga Varali|asc|0,1,1,4,4,5,6|1:b,3:b,5:b
+910|Raga Varamu|asc|0,2,3,5,6|1:b,4:b
+911|Raga Varini|asc|0,2,4,5,6|1:b,3:b,4:b
+912|Raga Vasantha|asc|0,1,2,3,4,5,6|2:b,5:b
+913|Raga Vasantha 2|asc|0,1,2,3,5,6|1:b
+914|Raga Vasantha (bhairavi)|asc|0,1,2,3,5,6|1:b,4:b,5:b
+915|Raga Vativasanta (bhairavi)|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+916|Raga Vegavahini|asc|0,1,2,3,4,5,6|1:b,6:b
+917|Raga Velavali|asc|0,1,2,3,4,5,6|2:b
+918|Raga Vibhas (bhairava)|asc|0,1,2,4,5|1:b,4:b
+919|Raga Vibhas (marva)|asc|0,1,2,4,5|1:b
+920|Raga Vibhavari (Revati)|asc|0,1,3,4,6|1:b,4:b
+921|Raga Vijayanagari|asc|0,1,2,4,4,5|2:b,3:b
+922|Raga Vijayasri|asc|0,1,1,4,4,6|1:b,3:b
+923|Raga Vijayavasanta|asc|0,2,3,4,6,6|2:#,4:b
+924|Raga Vilasini|asc|0,1,2,3,4,6|
+925|Raga Viravasantham|asc|0,1,2,3,4,6,6|2:b,5:b
+926|Raga Vivardhini|asc|0,1,2,3,4,6|5:b
+927|Raga Viyogavarali|asc|0,1,2,3,5,6|1:b,2:b,4:b
+928|Raga Vutari|asc|0,2,3,4,5,6|2:#,5:b
+929|Raga Yaman Kalyan|asc|0,1,2,3,4,4,5,6|4:b
+930|Raga Yamuna Kalyani|asc|0,1,2,3,4,5|3:#
+931|Raga Yashranjani|asc|0,1,4,4,5|1:b,2:b,4:b
+932|Raga Zilaf|asc|0,2,3,4,5|4:b
+933|Raga Zilla|asc|0,1,2,2,3,4,5,6|2:b,7:b
+934|Rast|asc|0,1,2,3,4,5,6|
+935|Rast ▲|asc|0,1,2,3,4,5,6|
+936|Rast ▼|desc|7,6,5,4,3,2,1|1:b
+937|Ravel|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:b
+938|Relative Minor Pentatonic|asc|0,2,3,4,6|1:b,4:b
+939|Ritsu|asc|0,1,2,3,5,6|1:b,2:b,4:b,5:b
+940|Ritsu Gagaku|asc|0,1,3,4,5|
+941|Ritsusen|asc|0,1,3,4,5|
+942|Romanian Major|asc|0,1,2,3,4,5,6|1:b,3:#,6:b
+943|Romanian Minor|asc|0,1,2,3,4,5,6|2:b,3:#,6:b
+944|Rui Bin|asc|0,1,3,4,6|4:b
+945|Ryo|asc|0,1,2,3,4,4,5,6,6|4:b,7:b
+946|Ryosen|asc|0,1,2,4,5|
+947|Ryukyu|asc|0,2,3,4,6|
+948|Sabach minor|asc|0,1,2,2,4,5,6|2:b,5:b,6:b
+949|Sakura|asc|0,1,3,4,5|1:b,4:b
+950|Sansagari|asc|0,3,5|2:#
+951|Scottish Hexatonic|asc|0,1,2,3,4,5|
+952|Scottish Pentatonic|asc|0,1,3,4,5|
+953|Scriabin|asc|0,1,2,4,5|1:b
+954|Se|asc|0,1,2,3,4,5,6|2:b,5:b,6:b
+955|Sengah|asc|0,2,2,3,4,5,6|1:b,5:b
+956|Shang|asc|0,1,2,3,4,5,6|6:b
+957|Shang 2|asc|0,1,3,4,6|4:b
+958|Shostakovich|asc|0,1,2,2,4,4,5,6|1:b,2:b,4:b
+959|Souzinak minor|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+960|Spanish Gypsy|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+961|Spanish Major|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+962|Spanish Mode|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+963|Spanish Phrygian I|asc|0,1,2,3,4,5,6|1:b,5:b,6:b
+964|Spanish Phrygian II|asc|0,1,2,2,3,4,5,6|1:b,2:b,6:b,7:b
+965|Spanish Phrygian III|asc|0,1,2,3,4,5,6|2:b,3:#,6:b
+966|Super Locrian|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:b
+967|Super Locrian diminished|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:bb
+968|Suspended Pentatonic|asc|0,1,3,4,6|4:b
+969|Symmetrical Diminished|asc|0,1,2,2,3,4,5,6|1:b,2:b,4:#,7:b
+970|Symmetrical Decatonic|asc|0,1,1,2,3,4,4,5,6,6|1:b,5:b,7:b,8:b
+971|Synthetic Mixture #5|asc|0,1,2,3,4,5,6|3:#,4:#,6:b
+972|Syrian pentatonic|asc|0,1,2,3,5|1:b,4:b
+973|Tabahaniotiko|asc|0,1,2,3,4,5,6|5:b
+974|Taishikicho|asc|0,1,2,3,4,4,5,6,6|4:b,7:b
+975|Takemitsu Tree Line mode 1|asc|0,1,2,4,5,6|2:b,3:b,4:b
+976|Takemitsu Tree Line mode 2|asc|0,1,2,4,5,6|2:b,3:b,4:b,5:b
+977|Tcherepnin Nine-Note Mode I|asc|0,1,2,2,3,4,5,5,6|1:b,2:b,6:b
+978|Tcherepnin Major Pentatonic Mode I|asc|0,1,2,4,5|
+979|Tcherepnin Major Pentatonic Mode II|asc|0,1,3,4,6|
+980|Tcherepnin Major Pentatonic Mode III|asc|0,2,3,5,6|1:b,3:b,4:b
+981|Tcherepnin Major Pentatonic Mode IV|asc|0,1,3,4,5|
+982|Tcherepnin Major Pentatonic Mode V|asc|0,2,3,4,6|1:b,4:b
+983|Tcherepnin Minor Pentatonic Mode I|asc|0,1,2,4,5|2:b,4:b
+984|Tcherepnin Minor Pentatonic Mode II|asc|0,1,3,4,6|1:b,3:b,4:b
+985|Tcherepnin Minor Pentatonic Mode III|asc|0,2,3,5,6|
+986|Tcherepnin Minor Pentatonic Mode IV|asc|0,1,3,4,5|1:b,4:b
+987|Tcherepnin Minor Pentatonic Mode V|asc|0,2,3,4,6|2:#
+988|Tetrardus authenticus|asc|0,1,2,3,4,5,6|6:b
+989|Tetrardus plagis|asc|0,1,2,3,4,5,6|2:b,6:b
+990|Three Semitone|asc|0,1,3,5|1:#,2:#
+991|Tizita Major|asc|0,1,2,4,5|
+992|Tizita Minor|asc|0,1,2,4,5|1:b,2:b,4:b
+993|Todi Thaat|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b
+994|Todi Thaat 2|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b
+995|Tritus authenticus|asc|0,1,2,4,4,5,6|1:b,2:b,3:b,5:b
+996|Tritus plagis|asc|0,1,2,3,4,5,6|
+997|Tsinganikos|asc|0,1,2,3,4,5,6|1:b,4:b,6:b
+998|Tunisian|asc|0,1,2,4,4,5,6|2:b,3:b,6:b
+999|Ultra Locrian|asc|0,1,2,3,4,5,6|1:b,2:b,3:b,4:b,5:b,6:bb
+1000|Ujo|asc|0,1,3,4,5|
+1001|Ute tritonic|asc|0,2,6|1:b,2:b
+1002|Utility Minor|asc|0,1,2,3,4,5,6,6|2:b,5:b,6:b
+1003|Van der Horst Octatonic|asc|0,1,2,3,4,4,5,6|1:b,2:b,4:b
+1004|Verdi's Enigmatic ▲|asc|0,1,2,4,5,6,6|1:b,3:b,4:b,5:b
+1005|Verdi's Enigmatic ▼|desc|7,6,5,4,2,1,1|2:b,6:b
+1006|Verdi's Scala Enigmatica|asc|0,1,2,3,4,5,6,6|1:b,4:b,5:b,6:b
+1007|Warao ditonic|asc|0,5|1:#
+1008|Warao tetratonic|asc|0,1,2,6|2:b,3:b
+1009|Warao tritonic|asc|0,3,4|
+1010|Whole-Half step|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+1011|Whole-Half tone|asc|0,1,2,3,4,5,5,6|2:b,4:b,5:b
+1012|Whole-tone I|asc|0,1,2,3,4,5|3:#,4:#,5:#
+1013|Xin|asc|0,1,2,3,4,5,6|
+1014|Yishtabach|asc|0,1,2,3,4,5,6|1:b,2:b,4:b,5:b,6:b
+1015|Yi Ze|asc|0,2,3,5,6|1:b,3:b,4:b
+1016|Yo (shomyo, Gagaku)|asc|0,1,3,4,5|
+1017|Yona Nuki Major|asc|0,1,2,4,5|
+1018|Yona Nuki Minor|asc|0,1,2,4,5|2:b,4:b
+1019|Yosen|asc|0,1,3,4,5,6|5:b
+1020|Youlan|asc|0,1,1,2,3,4,4,5,6|1:b,5:b,8:b
+1021|Yu|asc|0,1,2,3,4,5,6|2:b,6:b
+1022|Yu 2|asc|0,2,3,4,6|1:b,4:b
+1023|Zhalibny Minor|asc|0,1,2,3,4,5,6|2:b,5:b
+1024|Zheng|asc|0,1,3,4,5|
+1025|Zhi|asc|0,1,3,4,5|
+1026|Zirafkend : Arabic|asc|0,1,2,3,4,5,5,6|2:b,5:b
+1027|Zokuso|asc|0,1,2,3,4,5,6|1:b,2:b,5:b,6:b

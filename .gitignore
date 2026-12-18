@@ -1,0 +1,17 @@
+# build output
+/target/
+/dist/
+*.apk
+
+# Android build files
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/jniLibs/
+android/local.properties
+*.keystore
+*.jks
+
+# local-only files
+/shots/
+import-folder.txt

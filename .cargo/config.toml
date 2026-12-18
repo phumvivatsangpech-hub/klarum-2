@@ -1,0 +1,15 @@
+# Android phone builds (64-bit ARM). The NDK is the one Android Studio installed.
+# If your NDK lives elsewhere, change the paths below (or run build-android.ps1, which finds it).
+[target.aarch64-linux-android]
+linker = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android26-clang.cmd"
+ar = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+
+[target.x86_64-linux-android]
+linker = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/x86_64-linux-android26-clang.cmd"
+ar = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+
+[env]
+CC_aarch64_linux_android = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android26-clang.cmd"
+AR_aarch64_linux_android = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+CC_x86_64_linux_android = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/x86_64-linux-android26-clang.cmd"
+AR_x86_64_linux_android = "C:/Users/PLE/AppData/Local/Android/Sdk/ndk/android-ndk-r27c/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
